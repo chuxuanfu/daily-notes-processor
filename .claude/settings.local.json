@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__quip__get_shared_folders"
+    ]
+  }
+}

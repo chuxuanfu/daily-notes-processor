@@ -1,0 +1,32 @@
+# Apple Notes Configuration
+apple_notes:
+  account: "chuxuan_fu@apple.com"
+  folder: "Work Knowledge"
+  date_format: "%Y-%m-%d"  # e.g., 2026-01-15
+
+# Media Processing
+media:
+  voice_model: "base"  # Whisper model: tiny, base, small, medium, large
+  ocr_languages: ["en", "ch_sim"]  # EasyOCR languages (en=English, ch_sim=Simplified Chinese)
+  plot_style: "seaborn"  # matplotlib style
+  plot_dpi: 300
+  supported_audio_formats: [".m4a", ".mp3", ".wav", ".aac"]
+  supported_image_formats: [".png", ".jpg", ".jpeg", ".heic"]
+
+# LLM Configuration
+llm:
+  provider: "ollama"
+  model: "llama3.1:8b"
+  endpoint: "http://localhost:11434"
+  temperature: 0.7
+  max_tokens: 4000
+
+# Paths
+# Structure: ~/Documents/Work_Knowledge/MMDDYYYY/
+#   - Original/ (temp markdown file)
+#   - Original/Attachments/ (voice memos, images)
+#   - Original/Plots/ (generated charts)
+#   - MMDDYYYY_knowledge.md (final processed file)
+paths:
+  base_dir: "~/Documents/Work_Knowledge"
+  date_folder_format: "%m%d%Y"  # e.g., "01162026"
